@@ -55,6 +55,7 @@ esp_err_t control_system_init(const control_system_config_t *config)
     ESP_ERROR_CHECK(pd_controller_init(&cfg.pd_controller_config));
     ESP_ERROR_CHECK(pi_controller_init(&cfg.pi_controller_config));
     ESP_ERROR_CHECK(kinematics_init(&cfg.kinematics_config));
+    ESP_ERROR_CHECK(position_controller_init(&cfg.position_controller_config));
 
 
     // Set the control system initialized bit in the event group
@@ -98,9 +99,10 @@ void control_system_task(void *arg)
     //float max_qd = cfg.motor_model_config.params[1].max_velocity; // Maximale Geschwindigkeit für die Gelenke (rad/s)
     //float transmission_ratio = cfg.motor_model_config.params[1].transmission_ratio; // Übersetzungsverhältnis für die Gelenke
     float q_global[3] = {0.0f, 0.0f, 0.0f}; // Globale Position des Roboters (x, y, phi)
-    //float qd_global[3] = {0.0f, 0.0f, 0.0f}; // Globale Geschwindigkeit des Roboters (vx, vy, omega)
-    float xid_soll_robot[3] = {0.0f, 0.0f, 1.047f}; // Soll Geschwindigkeit des Roboters im Roboterkoordinatensystem (vx, vy, omega)
+    float qd_global[3] = {0.0f, 0.0f, 0.0f}; // Globale Geschwindigkeit des Roboters (vx, vy, omega)
+    float xid_soll_robot[3] = {0.0f, 0.0f, 0.0f}; // Soll Geschwindigkeit des Roboters im Roboterkoordinatensystem (vx, vy, omega)
     TickType_t last_wake = xTaskGetTickCount();
+    position_controller_set_target((const float[3]){0.3f, 0.3f, 1.571f}); // Set the target position and orientation for the position controller
     while (!safety_system_is_shutting_down())
     {
         /* Praktikum 1
@@ -198,7 +200,7 @@ void control_system_task(void *arg)
         xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));
         */
         
-        /* Praktikum 4 Aufgabe 1
+        //Praktikum 4 Aufgabe 1
         encoder_driver_get_angles(shaft_angles);
 
         motor_model_calc_q(shaft_angles, q);
@@ -209,14 +211,15 @@ void control_system_task(void *arg)
         kinematics_calc_fw_kin_odom(qd, q_global, qd_global);
 
 
-        udp_interface_add_control_sample(q_global[0], q_global[1]);
+        udp_interface_add_control_sample(shaft_angles[0], shaft_angles[1], q_global[0], q_global[1], q_global[2], qd_global[0], qd_global[1], qd_global[2]);
         ESP_LOGI(TAG, "q_global = [%.3f, %.3f, %.3f] m, m, rad", q_global[0], q_global[1], q_global[2]);
         //ESP_LOGI(TAG, "qd_global = [%.3f, %.3f, %.3f] m/s, m/s, rad/s", qd_global[0], qd_global[1], qd_global[2]);
 
         // Wait for the next cycle
         xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));
-        */
         
+
+        /* Praktikum 4 Aufgabe 2
         encoder_driver_get_angles(shaft_angles);
         motor_model_calc_q(shaft_angles, q);
         motor_model_calc_qd(q, qd);
@@ -233,6 +236,33 @@ void control_system_task(void *arg)
 
         // Wait for the next cycle
         xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));
+        */
+
+        /* Praktikum 5
+        encoder_driver_get_angles(shaft_angles);
+        motor_model_calc_q(shaft_angles, q);
+        motor_model_calc_qd(q, qd);
+
+        kinematics_calc_fw_kin_odom(qd, q_global, qd_global);
+        position_controller_run(q_global, xid_soll_robot);
+        kinematics_calc_inv_kin(xid_soll_robot, qd_soll);
+
+        pi_controller_calc_Q(qd, qd_soll, Q);
+        motor_model_calc_voltage(Q, qd, U);
+        motor_driver_set_voltage(U);
+
+
+
+        udp_interface_add_control_sample(q_global[0], q_global[1]);
+        // LOGI nicht einschalten... sonst hackt der Motor
+        //ESP_LOGI(TAG, "qd_soll = [%.3f, %.3f] m/s, m/s", q[0], q[1]);
+        //ESP_LOGI(TAG, "qd_global = [%.3f, %.3f, %.3f] m/s, m/s, rad/s", qd_global[0], qd_global[1], qd_global[2]);
+
+        // Wait for the next cycle
+        xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));  
+        */     
+
+
 
     }
 

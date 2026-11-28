@@ -12,6 +12,7 @@
 #include <freertos/semphr.h>
 #include <safety_system.h>
 #include <esp_log.h>
+#include <position_controller_diff_drive.h>
 
 static const char *TAG = "Sequencer"; /**< Tag for logging purposes */
 
@@ -70,6 +71,8 @@ static char *sequencer_step_type_to_string(sequencer_step_type_t type)
     {
     case WAIT:
         return "WAIT";
+    case MOVE_TO_POSITION:
+        return "MOVE_TO_POSITION";
     default:
         return "UNKNOWN";
     }
@@ -343,6 +346,39 @@ void sequencer_task(void *arg)
                 // Increment the cycle counter
                 i++;
                 break;
+
+            case MOVE_TO_POSITION:
+
+                if (!step_initialized)
+                {
+                    ESP_LOGI(TAG, "Executing MOVE_TO_POSITION step to (x=%.3f, y=%.3f, phi=%.3f rad)", current_step.move_to_position.x, current_step.move_to_position.y, current_step.move_to_position.phi);
+                    float target[3] = {current_step.move_to_position.x, current_step.move_to_position.y, current_step.move_to_position.phi};
+                    position_controller_set_target(target);
+                    step_initialized = true;
+                }
+
+                if (position_controller_is_target_reached())
+                {
+                    ESP_LOGI(TAG, "Target position reached.");
+                    step_in_progress = false;
+                    step_initialized = false;
+                    abort_requested = false;
+                    sequencer_remove_step_from_queue(current_step.id); // Remove the completed step from the queue
+                    break;
+                }
+
+                if (abort_requested)
+                {
+                    step_in_progress = false;
+                    step_initialized = false;
+                    abort_requested = false;
+                    ESP_LOGW(TAG, "MOVE_TO_POSITION step aborted.");
+                    break;
+                }
+                // Increment the cycle counter
+                i++;
+                break;
+                
             default:
                 ESP_LOGW(TAG, "Unknown step type: %d", current_step.type);
                 step_in_progress = false;

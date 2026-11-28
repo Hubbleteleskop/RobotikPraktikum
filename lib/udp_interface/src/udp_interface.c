@@ -64,6 +64,12 @@ typedef struct __attribute__((packed))
     uint32_t timestamp_us; /**< System time in microseconds at sampling point */
     float enc_A_pos;       /**< Encoder A position (rad) */
     float enc_B_pos;       /**< Encoder B position (rad) */
+    float pose_x;          /**< Robot pose x-coordinate (m) */
+    float pose_y;          /**< Robot pose y-coordinate (m) */
+    float pose_phi;        /**< Robot pose orientation (rad) */
+    float vel_x;           /**< Robot velocity in x-direction (m/s) */
+    float vel_y;           /**< Robot velocity in y-direction (m/s) */
+    float vel_omega;       /**< Robot angular velocity (rad/s) */
 } telemetry_control_sample_t;
 
 /**
@@ -251,13 +257,19 @@ void udp_interface_add_safety_sample(safety_level_t safety_level)
     }
 }
 
-void udp_interface_add_control_sample(float enc_A_pos, float enc_B_pos)
+void udp_interface_add_control_sample(float enc_A_pos, float enc_B_pos, float pose_x, float pose_y, float pose_phi, float vel_x, float vel_y, float vel_omega)
 {
     // Create a telemetry control sample with the current timestamp and control data
     telemetry_control_sample_t sample = {
         .timestamp_us = (uint32_t)(esp_timer_get_time() & 0xFFFFFFFF),
         .enc_A_pos = enc_A_pos,
         .enc_B_pos = enc_B_pos,
+        .pose_x = pose_x,
+        .pose_y = pose_y,
+        .pose_phi = pose_phi,
+        .vel_x = vel_x,
+        .vel_y = vel_y,
+        .vel_omega = vel_omega,
     };
     // Attempt to enqueue the sample; if the queue is full, increment the dropped sample counter
     if (xQueueSend(telemetry_control_queue, &sample, 0) != pdTRUE)

@@ -26,6 +26,8 @@ typedef enum
 {
     WAIT = 0,             /**< Wait for a specified duration */
 
+    MOVE_TO_POSITION,     /**< Move to a specified position */
+
     _COUNT /**< Count of step types, used for validation */
 } sequencer_step_type_t;
 
@@ -42,6 +44,12 @@ typedef struct
         {
             uint32_t duration_ms; /**< Duration to wait in milliseconds */
         } wait;                   /**< Parameters for WAIT step */
+        struct
+        {
+            float x;              /**< Target x position [m] */
+            float y;              /**< Target y position [m] */
+            float phi;            /**< Target orientation [rad] */
+        } move_to_position;      /**< Parameters for MOVE_TO_POSITION step */
     };
 } sequencer_step_t;
 

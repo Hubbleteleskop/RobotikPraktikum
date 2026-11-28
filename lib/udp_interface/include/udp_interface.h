@@ -78,8 +78,14 @@ void udp_interface_add_safety_sample(safety_level_t safety_level);
  *
  * @param enc_A_pos Encoder A position (rad)
  * @param enc_B_pos Encoder B position (rad)
+ * @param pose_x Robot pose x-coordinate (m)
+ * @param pose_y Robot pose y-coordinate (m)
+ * @param pose_phi Robot pose orientation (rad)
+ * @param vel_x Robot velocity in x-direction (m/s)
+ * @param vel_y Robot velocity in y-direction (m/s)
+ * @param vel_omega Robot angular velocity (rad/s)
  */
-void udp_interface_add_control_sample(float enc_A_pos, float enc_B_pos);
+void udp_interface_add_control_sample(float enc_A_pos, float enc_B_pos, float pose_x, float pose_y, float pose_phi, float vel_x, float vel_y, float vel_omega);
 
 /**
  * @brief UDP interface task

@@ -13,6 +13,12 @@
   --sig-enc-A: #5eb3f6;
   --sig-enc-B: #f2a154;
   --sig-safety: #f5c451;
+  --sig-pose-x: #5eb3f6;
+  --sig-pose-y: #f2a154;
+  --sig-pose-phi: #7ee8a0;
+  --sig-vel-x: #5eb3f6;
+  --sig-vel-y: #f2a154;
+  --sig-vel-omega: #7ee8a0;
 
   --font-ui: "Inter", "Segoe UI", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;

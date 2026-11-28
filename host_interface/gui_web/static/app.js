@@ -17,6 +17,12 @@
 const SIGNALS = {
   enc_A_pos:      { label: "Encoder A Position", color: getVar("--sig-enc-A"),  source: "control" },
   enc_B_pos:      { label: "Encoder B Position", color: getVar("--sig-enc-B"),  source: "control" },
+  pose_x:         { label: "Pose X [m]",         color: getVar("--sig-pose-x"),    source: "control" },
+  pose_y:         { label: "Pose Y [m]",         color: getVar("--sig-pose-y"),    source: "control" },
+  pose_phi:       { label: "Pose Phi [rad]",     color: getVar("--sig-pose-phi"),  source: "control" },
+  vel_x:          { label: "Velocity X [m/s]",   color: getVar("--sig-vel-x"),     source: "control" },
+  vel_y:          { label: "Velocity Y [m/s]",   color: getVar("--sig-vel-y"),     source: "control" },
+  vel_omega:      { label: "Omega [rad/s]",      color: getVar("--sig-vel-omega"), source: "control" },
   safety_level:   { label: "Safety Level",       color: getVar("--sig-safety"), source: "safety" },
 };
 
@@ -99,8 +105,10 @@ const panels = []; // { id, title, signals: Set<string>, windowSec, chart: Chart
  *        (Pose, Velocity, Safety).
  */
 function defaultPanels() {
-  addPanel("Encoder Position", ["enc_A_pos", "enc_B_pos"], 30);
+  addPanel("Pose", ["pose_x", "pose_y", "pose_phi"], 30);
+  addPanel("Velocity", ["vel_x", "vel_y", "vel_omega"], 30);
   addPanel("Safety", ["safety_level"], 30);
+  addPanel("Encoder Position", ["enc_A_pos", "enc_B_pos"], 30);
 }
 
 /**
@@ -367,6 +375,12 @@ function connectStream() {
       const tSec = toSessionSeconds(c.t_us);
       pushSample("enc_A_pos", tSec, c.enc_A_pos);
       pushSample("enc_B_pos", tSec, c.enc_B_pos);
+      pushSample("pose_x", tSec, c.pose_x);
+      pushSample("pose_y", tSec, c.pose_y);
+      pushSample("pose_phi", tSec, c.pose_phi);
+      pushSample("vel_x", tSec, c.vel_x);
+      pushSample("vel_y", tSec, c.vel_y);
+      pushSample("vel_omega", tSec, c.vel_omega);
     }
 
     if (batch.safety_samples.length) {

@@ -66,8 +66,8 @@ STEPS_PER_BATCH = 5
 
 ## One safety sample: `timestamp_us` (uint32), `safety_level` (uint8).
 SAFETY_SAMPLE_FMT = "<IB"
-## One control sample: `timestamp_us` (uint32), `enc_A_pos, enc_B_pos` (2x float32).
-CONTROL_SAMPLE_FMT = "<I2f"
+## One control sample: `timestamp_us` (uint32), `enc_A_pos, enc_B_pos` (2x float32). // NEU: erweitert um 6 Werte (Pose und Geschwindigkeit)
+CONTROL_SAMPLE_FMT = "<I2f6f"
 ## One sequencer step: `step_type, step_id` (uint8 each), `duration_ms` (uint32).
 SEQUENCER_STEP_FMT = "<BBI"
 ## Telemetry packet header: `magic, msg_type` (uint8 each), `seq` (uint16),
@@ -214,6 +214,18 @@ class ControlSample:
     enc_A_pos: float
     ## Encoder B position.
     enc_B_pos: float
+    ## Robot pose x-coordinate (m)
+    pose_x: float
+    ## Robot pose y-coordinate (m)
+    pose_y: float
+    ## Robot pose orientation (rad)
+    pose_phi: float
+    ## Robot velocity in x-direction (m/s)
+    vel_x: float
+    ## Robot velocity in y-direction (m/s)
+    vel_y: float
+    ## Robot angular velocity (rad/s)
+    vel_omega: float
 
 
 @dataclass
@@ -377,8 +389,8 @@ def parse_telemetry(data: bytes) -> Optional[TelemetryBatch]:
     for _ in range(control_cnt):
         if offset + CONTROL_SAMPLE_SIZE > len(data):
             break
-        ts, enc_A_pos, enc_B_pos = struct.unpack_from(CONTROL_SAMPLE_FMT, data, offset)
-        batch.control_samples.append(ControlSample(ts, enc_A_pos, enc_B_pos))
+        (ts,enc_A_pos,enc_B_pos,pose_x,pose_y,pose_phi,vel_x,vel_y,vel_omega) = struct.unpack_from(CONTROL_SAMPLE_FMT, data, offset)
+        batch.control_samples.append(ControlSample(ts, enc_A_pos, enc_B_pos, pose_x, pose_y, pose_phi, vel_x, vel_y, vel_omega))
         offset += CONTROL_SAMPLE_SIZE
 
     offset = HEADER_SIZE + SAMPLES_PER_BATCH * (SAFETY_SAMPLE_SIZE + CONTROL_SAMPLE_SIZE)
