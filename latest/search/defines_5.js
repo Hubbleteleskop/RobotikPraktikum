@@ -11,5 +11,12 @@ var searchData=
   ['pi_5fcontroller_5fintegral_5flimit_8',['PI_CONTROLLER_INTEGRAL_LIMIT',['../config_8h.html#a6cbdc68d5b4d34d5b7e20557a0c14649',1,'config.h']]],
   ['pi_5fcontroller_5fki_9',['PI_CONTROLLER_KI',['../config_8h.html#a24674936431ab24912de9fa48fd6e54b',1,'config.h']]],
   ['pi_5fcontroller_5fkp_10',['PI_CONTROLLER_KP',['../config_8h.html#a7c990cb69bbe7396c22c1acc06f7c3b4',1,'config.h']]],
-  ['proto_5fmagic_11',['PROTO_MAGIC',['../udp__interface_8c.html#a5544340b2d6c706f985c7b6bdb6e4c4e',1,'udp_interface.c']]]
+  ['position_5fcontroller_5fk1_11',['POSITION_CONTROLLER_K1',['../config_8h.html#a86fa2d4de858302a3ae3386bb49b08cc',1,'config.h']]],
+  ['position_5fcontroller_5fk2_12',['POSITION_CONTROLLER_K2',['../config_8h.html#ab01d65167ad6f1588b6b44d72bd6dfdc',1,'config.h']]],
+  ['position_5fcontroller_5fk3_13',['POSITION_CONTROLLER_K3',['../config_8h.html#a93664870c5a4ae06767bb30636f9a968',1,'config.h']]],
+  ['position_5fcontroller_5fmax_5fangular_5fvelocity_14',['POSITION_CONTROLLER_MAX_ANGULAR_VELOCITY',['../config_8h.html#a27ff4c3758e621b7389fe0af939b0692',1,'config.h']]],
+  ['position_5fcontroller_5fmax_5flinear_5fvelocity_5fx_15',['POSITION_CONTROLLER_MAX_LINEAR_VELOCITY_X',['../config_8h.html#acab0972f788da8f4ded61bb2048f8ed2',1,'config.h']]],
+  ['position_5fcontroller_5forientation_5ftolerance_16',['POSITION_CONTROLLER_ORIENTATION_TOLERANCE',['../config_8h.html#ae402099e835095ddcfbd88ec97f7fe6c',1,'config.h']]],
+  ['position_5fcontroller_5fposition_5ftolerance_17',['POSITION_CONTROLLER_POSITION_TOLERANCE',['../config_8h.html#aab43fca4dcf743d1d72c0740a567e606',1,'config.h']]],
+  ['proto_5fmagic_18',['PROTO_MAGIC',['../udp__interface_8c.html#a5544340b2d6c706f985c7b6bdb6e4c4e',1,'udp_interface.c']]]
 ];

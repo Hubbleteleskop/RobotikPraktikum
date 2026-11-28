@@ -1,29 +1,32 @@
 <map id="lib/control_system/include/control_system.h" name="lib/control_system/include/control_system.h">
-<area shape="rect" id="Node000001" title="Control system header file." alt="" coords="341,5,529,50"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="326,174,406,201"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="338,32,248,39,150,50,65,70,34,84,13,100,8,112,13,124,33,139,62,151,142,168,231,178,313,185,308,185,231,183,141,174,60,156,30,143,9,127,3,112,9,96,31,79,64,65,149,45,248,33,343,30"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="609,174,680,201"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="530,28,623,33,721,45,807,65,839,79,861,96,872,117,867,136,851,150,825,162,761,177,695,185,695,180,760,172,824,157,848,146,863,133,867,118,857,100,836,84,805,70,721,50,622,39,530,33"/>
-<area shape="rect" id="Node000004" href="$encoder__driver_8h.html" title="Header file for the encoder driver module." alt="" coords="24,98,153,126"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="342,53,160,97,158,91,344,48"/>
-<area shape="rect" id="Node000005" href="$motor__driver_8h.html" title="Header file for the motor driver module. This module provides functions to initialize and control the..." alt="" coords="586,98,703,126"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="491,48,600,92,594,92,490,53"/>
-<area shape="rect" id="Node000006" href="$lib_2control__system_2include_2motor__model_8h.html" title="Motor model header file." alt="" coords="727,98,847,126"/>
-<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="529,48,719,94,714,94,528,53"/>
-<area shape="rect" id="Node000007" href="$lib_2control__system_2include_2pd__controller_8h.html" title="PD position controller header file." alt="" coords="307,98,425,126"/>
-<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="419,49,389,88,385,84,415,52"/>
-<area shape="rect" id="Node000008" href="$lib_2control__system_2include_2pi__controller_8h.html" title="PI velocity controller header file." alt="" coords="449,98,563,126"/>
-<area shape="poly" id="edge14_Node000001_Node000008" title=" " alt="" coords="455,48,487,87,482,85,453,53"/>
-<area shape="rect" id="Node000009" href="$lib_2control__system_2include_2kinematics_8h.html" title="Kinematics header file for the robot system." alt="" coords="177,98,283,126"/>
-<area shape="poly" id="edge17_Node000001_Node000009" title=" " alt="" coords="378,52,278,94,276,89,383,50"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="139,124,312,170,309,174,138,129"/>
-<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="597,126,422,174,420,169,592,126"/>
-<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="647,124,647,160,643,156,643,128"/>
-<area shape="poly" id="edge9_Node000006_Node000002" title=" " alt="" coords="729,123,716,128,422,179,421,174,715,123,724,124"/>
-<area shape="poly" id="edge10_Node000006_Node000003" title=" " alt="" coords="764,126,684,169,683,164,759,127"/>
-<area shape="poly" id="edge12_Node000007_Node000002" title=" " alt="" coords="368,124,368,160,364,156,364,128"/>
-<area shape="poly" id="edge13_Node000007_Node000003" title=" " alt="" coords="416,124,597,173,592,173,415,129"/>
-<area shape="poly" id="edge15_Node000008_Node000002" title=" " alt="" coords="484,126,405,169,403,164,478,127"/>
-<area shape="poly" id="edge16_Node000008_Node000003" title=" " alt="" coords="531,124,609,166,604,166,530,129"/>
-<area shape="poly" id="edge18_Node000009_Node000002" title=" " alt="" coords="255,124,331,166,326,166,254,129"/>
+<area shape="rect" id="Node000001" title="Control system header file." alt="" coords="472,5,660,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="458,191,538,218"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="469,35,396,44,319,57,253,75,229,87,213,100,204,113,201,125,202,136,208,145,230,162,265,175,355,192,445,201,439,202,354,197,264,180,228,166,204,149,197,137,196,125,200,111,209,96,226,82,251,70,318,51,395,39,474,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="813,191,884,218"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="660,26,770,29,889,39,944,48,993,60,1033,76,1060,96,1071,118,1067,137,1051,153,1027,167,964,187,899,199,899,194,962,181,1025,162,1048,149,1062,134,1066,118,1056,100,1030,81,992,65,943,53,888,44,769,34,661,31"/>
+<area shape="rect" id="Node000004" href="$encoder__driver_8h.html" title="Header file for the encoder driver module." alt="" coords="222,106,352,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="497,51,343,104,342,99,502,50"/>
+<area shape="rect" id="Node000005" href="$motor__driver_8h.html" title="Header file for the motor driver module. This module provides functions to initialize and control the..." alt="" coords="929,106,1045,134"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="661,42,784,65,918,95,934,102,929,101,917,101,783,71,660,48"/>
+<area shape="rect" id="Node000006" href="$lib_2control__system_2include_2motor__model_8h.html" title="Motor model header file." alt="" coords="506,106,626,134"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="568,48,568,92,564,89,564,52"/>
+<area shape="rect" id="Node000007" href="$lib_2control__system_2include_2pd__controller_8h.html" title="PD position controller header file." alt="" coords="650,106,767,134"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="601,48,678,98,673,98,599,53"/>
+<area shape="rect" id="Node000008" href="$lib_2control__system_2include_2pi__controller_8h.html" title="PI velocity controller header file." alt="" coords="792,106,905,134"/>
+<area shape="poly" id="edge14_Node000001_Node000008" title=" " alt="" coords="634,48,796,101,790,102,633,53"/>
+<area shape="rect" id="Node000009" href="$lib_2control__system_2include_2kinematics_8h.html" title="Kinematics header file for the robot system." alt="" coords="376,106,481,134"/>
+<area shape="poly" id="edge17_Node000001_Node000009" title=" " alt="" coords="535,50,462,100,460,95,530,52"/>
+<area shape="rect" id="Node000010" href="$lib_2control__system_2include_2position__controller__diff__drive_8h.html" title="Cartesian position controller for differential drive robots header file." alt="" coords="5,98,148,143"/>
+<area shape="poly" id="edge19_Node000001_Node000010" title=" " alt="" coords="471,46,166,101,164,101,161,96,165,95,472,41"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="322,132,452,184,447,185,320,137"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="950,134,918,145,818,165,718,181,554,201,553,195,717,175,817,160,917,140,945,135"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="967,134,885,185,883,180,962,135"/>
+<area shape="poly" id="edge9_Node000006_Node000002" title=" " alt="" coords="557,134,520,181,517,176,552,136"/>
+<area shape="poly" id="edge10_Node000006_Node000003" title=" " alt="" coords="611,132,639,140,801,189,796,189,637,145,611,137"/>
+<area shape="poly" id="edge12_Node000007_Node000002" title=" " alt="" coords="677,134,547,187,545,182,672,135"/>
+<area shape="poly" id="edge13_Node000007_Node000003" title=" " alt="" coords="732,132,816,183,810,182,730,137"/>
+<area shape="poly" id="edge15_Node000008_Node000002" title=" " alt="" coords="810,134,780,145,659,174,554,195,553,190,658,168,779,140,805,135"/>
+<area shape="poly" id="edge16_Node000008_Node000003" title=" " alt="" coords="850,133,851,177,846,173,847,137"/>
+<area shape="poly" id="edge18_Node000009_Node000002" title=" " alt="" coords="441,132,480,179,475,178,439,137"/>
+<area shape="poly" id="edge20_Node000010_Node000002" title=" " alt="" coords="148,136,166,140,444,192,441,196,165,145,148,141"/>
 </map>

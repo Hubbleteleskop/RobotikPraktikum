@@ -203,7 +203,7 @@ Variables</h2></td></tr>
 </div></td></tr>
 <tr class="memitem:aa841ae975ebdd11c2418e0fdf340af87" id="r_aa841ae975ebdd11c2418e0fdf340af87"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#aa841ae975ebdd11c2418e0fdf340af87">SAFETY_SAMPLE_FMT</a> = &quot;&lt;IB&quot;</td></tr>
 <tr class="memdesc:aa841ae975ebdd11c2418e0fdf340af87"><td class="mdescLeft">&#160;</td><td class="mdescRight">One safety sample: <span class="tt">timestamp_us</span> (uint32), <span class="tt">safety_level</span> (uint8).  <br /></td></tr>
-<tr class="memitem:a6da6bcb523f11d2c06bdb6941f3096bd" id="r_a6da6bcb523f11d2c06bdb6941f3096bd"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#a6da6bcb523f11d2c06bdb6941f3096bd">CONTROL_SAMPLE_FMT</a> = &quot;&lt;I2f&quot;</td></tr>
+<tr class="memitem:a6da6bcb523f11d2c06bdb6941f3096bd" id="r_a6da6bcb523f11d2c06bdb6941f3096bd"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#a6da6bcb523f11d2c06bdb6941f3096bd">CONTROL_SAMPLE_FMT</a> = &quot;&lt;I2f6f&quot;</td></tr>
 <tr class="memdesc:a6da6bcb523f11d2c06bdb6941f3096bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">One control sample: <span class="tt">timestamp_us</span> (uint32), <span class="tt">enc_A_pos, enc_B_pos</span> (2x float32).  <br /></td></tr>
 <tr class="memitem:a667d57a7a1ca1a33f2dfc54dc806248f" id="r_a667d57a7a1ca1a33f2dfc54dc806248f"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#a667d57a7a1ca1a33f2dfc54dc806248f">SEQUENCER_STEP_FMT</a> = &quot;&lt;BBI&quot;</td></tr>
 <tr class="memdesc:a667d57a7a1ca1a33f2dfc54dc806248f"><td class="mdescLeft">&#160;</td><td class="mdescRight">One sequencer step: <span class="tt">step_type, step_id</span> (uint8 each), <span class="tt">duration_ms</span> (uint32).  <br /></td></tr>
@@ -527,12 +527,13 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">str CONTROL_SAMPLE_FMT = &quot;&lt;I2f&quot;</td>
+          <td class="memname">str CONTROL_SAMPLE_FMT = &quot;&lt;I2f6f&quot;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>One control sample: <span class="tt">timestamp_us</span> (uint32), <span class="tt">enc_A_pos, enc_B_pos</span> (2x float32). </p>
+<p>// NEU: erweitert um 6 Werte (Pose und Geschwindigkeit) </p>
 
 </div>
 </div>

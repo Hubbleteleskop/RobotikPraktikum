@@ -190,8 +190,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:aca61b2e39e2a62cb1cd37adf75a21369"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the UDP interface.  <br /></td></tr>
 <tr class="memitem:acb00a69ed1834fef3b06e3f2b5918780" id="r_acb00a69ed1834fef3b06e3f2b5918780"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acb00a69ed1834fef3b06e3f2b5918780">udp_interface_add_safety_sample</a> (<a class="el" href="safety__system_8h.html#a36ec13c049e81bc20e2010b1ce3f72c3">safety_level_t</a> safety_level)</td></tr>
 <tr class="memdesc:acb00a69ed1834fef3b06e3f2b5918780"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a telemetry safety sample to the queue.  <br /></td></tr>
-<tr class="memitem:ab42a36a8d3315123feffe418b13a7f91" id="r_ab42a36a8d3315123feffe418b13a7f91"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab42a36a8d3315123feffe418b13a7f91">udp_interface_add_control_sample</a> (float enc_A_pos, float enc_B_pos)</td></tr>
-<tr class="memdesc:ab42a36a8d3315123feffe418b13a7f91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a telemetry control sample to the queue.  <br /></td></tr>
+<tr class="memitem:a97683797dfea1b714bd731d4fff054c4" id="r_a97683797dfea1b714bd731d4fff054c4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a97683797dfea1b714bd731d4fff054c4">udp_interface_add_control_sample</a> (float enc_A_pos, float enc_B_pos, float pose_x, float pose_y, float pose_phi, float vel_x, float vel_y, float vel_omega)</td></tr>
+<tr class="memdesc:a97683797dfea1b714bd731d4fff054c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a telemetry control sample to the queue.  <br /></td></tr>
 <tr class="memitem:a4234765e556d8c46709e0c26e38d2da4" id="r_a4234765e556d8c46709e0c26e38d2da4"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4234765e556d8c46709e0c26e38d2da4">handle_command</a> (const uint8_t *buf, int len, struct sockaddr_in *peer_addr, struct sockaddr_in *from_addr, bool *peer_known)</td></tr>
 <tr class="memdesc:a4234765e556d8c46709e0c26e38d2da4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle incoming command messages.  <br /></td></tr>
 <tr class="memitem:a5541540166f979fd40d84a4226135646" id="r_a5541540166f979fd40d84a4226135646"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5541540166f979fd40d84a4226135646">udp_interface_task</a> (void *arg)</td></tr>
@@ -440,8 +440,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="ab42a36a8d3315123feffe418b13a7f91" name="ab42a36a8d3315123feffe418b13a7f91"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab42a36a8d3315123feffe418b13a7f91">&#9670;&#160;</a></span>udp_interface_add_control_sample()</h2>
+<a id="a97683797dfea1b714bd731d4fff054c4" name="a97683797dfea1b714bd731d4fff054c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97683797dfea1b714bd731d4fff054c4">&#9670;&#160;</a></span>udp_interface_add_control_sample()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -454,7 +454,37 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>enc_B_pos</em></span>&#160;)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>enc_B_pos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>pose_x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>pose_y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>pose_phi</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>vel_x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>vel_y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>vel_omega</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -465,6 +495,12 @@ Variables</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">enc_A_pos</td><td>Encoder A position (rad) </td></tr>
     <tr><td class="paramname">enc_B_pos</td><td>Encoder B position (rad) </td></tr>
+    <tr><td class="paramname">pose_x</td><td>Robot pose x-coordinate (m) </td></tr>
+    <tr><td class="paramname">pose_y</td><td>Robot pose y-coordinate (m) </td></tr>
+    <tr><td class="paramname">pose_phi</td><td>Robot pose orientation (rad) </td></tr>
+    <tr><td class="paramname">vel_x</td><td>Robot velocity in x-direction (m/s) </td></tr>
+    <tr><td class="paramname">vel_y</td><td>Robot velocity in y-direction (m/s) </td></tr>
+    <tr><td class="paramname">vel_omega</td><td>Robot angular velocity (rad/s) </td></tr>
   </table>
   </dd>
 </dl>

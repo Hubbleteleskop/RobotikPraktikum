@@ -20,7 +20,7 @@ var udp__interface_8c =
     [ "UDP_INTERFACE_INITIALIZED_BIT", "udp__interface_8c.html#af1683b8eaacf1c0d74968fe6e96fbe22", null ],
     [ "WIFI_CONNECTED_BIT", "udp__interface_8c.html#ad552e7688532cbbecd3967538ced06ac", null ],
     [ "handle_command", "udp__interface_8c.html#a4234765e556d8c46709e0c26e38d2da4", null ],
-    [ "udp_interface_add_control_sample", "udp__interface_8c.html#ab42a36a8d3315123feffe418b13a7f91", null ],
+    [ "udp_interface_add_control_sample", "udp__interface_8c.html#a97683797dfea1b714bd731d4fff054c4", null ],
     [ "udp_interface_add_safety_sample", "udp__interface_8c.html#acb00a69ed1834fef3b06e3f2b5918780", null ],
     [ "udp_interface_init", "udp__interface_8c.html#aca61b2e39e2a62cb1cd37adf75a21369", null ],
     [ "udp_interface_task", "udp__interface_8c.html#a5541540166f979fd40d84a4226135646", null ],

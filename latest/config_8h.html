@@ -182,6 +182,13 @@ Macros</h2></td></tr>
 <tr class="memitem:aaf363c4643cec0094efc31087b755182" id="r_aaf363c4643cec0094efc31087b755182"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aaf363c4643cec0094efc31087b755182">PI_CONTROLLER_DIM</a>&#160;&#160;&#160;2</td></tr>
 <tr class="memitem:a81b6e5c4e6baad41ab0f69132c3a90c6" id="r_a81b6e5c4e6baad41ab0f69132c3a90c6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a81b6e5c4e6baad41ab0f69132c3a90c6">KINEMATICS_DT</a>&#160;&#160;&#160;((float)<a class="el" href="#a0e3cc4a366ffb5700421398683f33a60">CONTROL_SYSTEM_TASK_PERIOD_MS</a> / 1000.0f)</td></tr>
 <tr class="memitem:a816e18fb2b1960f9cc08514777d7901e" id="r_a816e18fb2b1960f9cc08514777d7901e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a816e18fb2b1960f9cc08514777d7901e">KINEMATICS_WHEEL_DISTANCE</a>&#160;&#160;&#160;0.15f</td></tr>
+<tr class="memitem:a86fa2d4de858302a3ae3386bb49b08cc" id="r_a86fa2d4de858302a3ae3386bb49b08cc"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a86fa2d4de858302a3ae3386bb49b08cc">POSITION_CONTROLLER_K1</a>&#160;&#160;&#160;0.6f</td></tr>
+<tr class="memitem:ab01d65167ad6f1588b6b44d72bd6dfdc" id="r_ab01d65167ad6f1588b6b44d72bd6dfdc"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab01d65167ad6f1588b6b44d72bd6dfdc">POSITION_CONTROLLER_K2</a>&#160;&#160;&#160;2.0f</td></tr>
+<tr class="memitem:a93664870c5a4ae06767bb30636f9a968" id="r_a93664870c5a4ae06767bb30636f9a968"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a93664870c5a4ae06767bb30636f9a968">POSITION_CONTROLLER_K3</a>&#160;&#160;&#160;0.8f</td></tr>
+<tr class="memitem:aab43fca4dcf743d1d72c0740a567e606" id="r_aab43fca4dcf743d1d72c0740a567e606"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aab43fca4dcf743d1d72c0740a567e606">POSITION_CONTROLLER_POSITION_TOLERANCE</a>&#160;&#160;&#160;0.01f</td></tr>
+<tr class="memitem:ae402099e835095ddcfbd88ec97f7fe6c" id="r_ae402099e835095ddcfbd88ec97f7fe6c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ae402099e835095ddcfbd88ec97f7fe6c">POSITION_CONTROLLER_ORIENTATION_TOLERANCE</a>&#160;&#160;&#160;0.01f</td></tr>
+<tr class="memitem:acab0972f788da8f4ded61bb2048f8ed2" id="r_acab0972f788da8f4ded61bb2048f8ed2"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#acab0972f788da8f4ded61bb2048f8ed2">POSITION_CONTROLLER_MAX_LINEAR_VELOCITY_X</a>&#160;&#160;&#160;0.1f</td></tr>
+<tr class="memitem:a27ff4c3758e621b7389fe0af939b0692" id="r_a27ff4c3758e621b7389fe0af939b0692"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a27ff4c3758e621b7389fe0af939b0692">POSITION_CONTROLLER_MAX_ANGULAR_VELOCITY</a>&#160;&#160;&#160;0.3f</td></tr>
 <tr class="memitem:a0e3cc4a366ffb5700421398683f33a60" id="r_a0e3cc4a366ffb5700421398683f33a60"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a0e3cc4a366ffb5700421398683f33a60">CONTROL_SYSTEM_TASK_PERIOD_MS</a>&#160;&#160;&#160;5</td></tr>
 <tr class="memitem:ab261af5cc162e1530abc121e3c5595f6" id="r_ab261af5cc162e1530abc121e3c5595f6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab261af5cc162e1530abc121e3c5595f6">CONTROL_SYSTEM_TASK_PERIOD_S</a>&#160;&#160;&#160;((float)<a class="el" href="#a0e3cc4a366ffb5700421398683f33a60">CONTROL_SYSTEM_TASK_PERIOD_MS</a> / 1000.0f)</td></tr>
 <tr class="memitem:a74311650343a51ff29124bf2c7739898" id="r_a74311650343a51ff29124bf2c7739898"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a74311650343a51ff29124bf2c7739898">CONTROL_SYSTEM_TASK_FREQUENCY_HZ</a>&#160;&#160;&#160;(1.0f / (float)<a class="el" href="#ab261af5cc162e1530abc121e3c5595f6">CONTROL_SYSTEM_TASK_PERIOD_S</a>)</td></tr>
@@ -795,6 +802,111 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Proportional gain for the PI controller [1/s] </p>
+
+</div>
+</div>
+<a id="a86fa2d4de858302a3ae3386bb49b08cc" name="a86fa2d4de858302a3ae3386bb49b08cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86fa2d4de858302a3ae3386bb49b08cc">&#9670;&#160;</a></span>POSITION_CONTROLLER_K1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_K1&#160;&#160;&#160;0.6f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Position control parameter 1 [1/s] </p>
+
+</div>
+</div>
+<a id="ab01d65167ad6f1588b6b44d72bd6dfdc" name="ab01d65167ad6f1588b6b44d72bd6dfdc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab01d65167ad6f1588b6b44d72bd6dfdc">&#9670;&#160;</a></span>POSITION_CONTROLLER_K2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_K2&#160;&#160;&#160;2.0f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Position control parameter 2 [1/s] </p>
+
+</div>
+</div>
+<a id="a93664870c5a4ae06767bb30636f9a968" name="a93664870c5a4ae06767bb30636f9a968"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93664870c5a4ae06767bb30636f9a968">&#9670;&#160;</a></span>POSITION_CONTROLLER_K3</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_K3&#160;&#160;&#160;0.8f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Position control parameter 3 [-] </p>
+
+</div>
+</div>
+<a id="a27ff4c3758e621b7389fe0af939b0692" name="a27ff4c3758e621b7389fe0af939b0692"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27ff4c3758e621b7389fe0af939b0692">&#9670;&#160;</a></span>POSITION_CONTROLLER_MAX_ANGULAR_VELOCITY</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_MAX_ANGULAR_VELOCITY&#160;&#160;&#160;0.3f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Maximum allowed angular robot velocity [rad/s] </p>
+
+</div>
+</div>
+<a id="acab0972f788da8f4ded61bb2048f8ed2" name="acab0972f788da8f4ded61bb2048f8ed2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acab0972f788da8f4ded61bb2048f8ed2">&#9670;&#160;</a></span>POSITION_CONTROLLER_MAX_LINEAR_VELOCITY_X</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_MAX_LINEAR_VELOCITY_X&#160;&#160;&#160;0.1f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Maximum allowed linear robot velocity in x direction [m/s] </p>
+
+</div>
+</div>
+<a id="ae402099e835095ddcfbd88ec97f7fe6c" name="ae402099e835095ddcfbd88ec97f7fe6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae402099e835095ddcfbd88ec97f7fe6c">&#9670;&#160;</a></span>POSITION_CONTROLLER_ORIENTATION_TOLERANCE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_ORIENTATION_TOLERANCE&#160;&#160;&#160;0.01f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Orientation tolerance to consider target reached [rad] </p>
+
+</div>
+</div>
+<a id="aab43fca4dcf743d1d72c0740a567e606" name="aab43fca4dcf743d1d72c0740a567e606"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab43fca4dcf743d1d72c0740a567e606">&#9670;&#160;</a></span>POSITION_CONTROLLER_POSITION_TOLERANCE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define POSITION_CONTROLLER_POSITION_TOLERANCE&#160;&#160;&#160;0.01f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Position tolerance to consider target reached [m] </p>
 
 </div>
 </div>
