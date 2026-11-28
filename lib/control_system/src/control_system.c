@@ -100,9 +100,9 @@ void control_system_task(void *arg)
     //float transmission_ratio = cfg.motor_model_config.params[1].transmission_ratio; // Übersetzungsverhältnis für die Gelenke
     float q_global[3] = {0.0f, 0.0f, 0.0f}; // Globale Position des Roboters (x, y, phi)
     float qd_global[3] = {0.0f, 0.0f, 0.0f}; // Globale Geschwindigkeit des Roboters (vx, vy, omega)
-    float xid_soll_robot[3] = {0.0f, 0.0f, 0.0f}; // Soll Geschwindigkeit des Roboters im Roboterkoordinatensystem (vx, vy, omega)
+    float xid_soll_robot[3] = {0.00f, 0.0f, 0.6282f}; // Soll Geschwindigkeit des Roboters im Roboterkoordinatensystem (vx, vy, omega)
     TickType_t last_wake = xTaskGetTickCount();
-    position_controller_set_target((const float[3]){0.3f, 0.3f, 1.571f}); // Set the target position and orientation for the position controller
+    //position_controller_set_target((const float[3]){0.3f, 0.3f, 1.571f}); // Set the target position and orientation for the position controller
     while (!safety_system_is_shutting_down())
     {
         /* Praktikum 1
@@ -200,7 +200,7 @@ void control_system_task(void *arg)
         xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));
         */
         
-        //Praktikum 4 Aufgabe 1
+        /*Praktikum 4 Aufgabe 1
         encoder_driver_get_angles(shaft_angles);
 
         motor_model_calc_q(shaft_angles, q);
@@ -217,9 +217,9 @@ void control_system_task(void *arg)
 
         // Wait for the next cycle
         xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));
-        
+        */
 
-        /* Praktikum 4 Aufgabe 2
+        // Praktikum 4 Aufgabe 2
         encoder_driver_get_angles(shaft_angles);
         motor_model_calc_q(shaft_angles, q);
         motor_model_calc_qd(q, qd);
@@ -229,14 +229,14 @@ void control_system_task(void *arg)
         motor_model_calc_voltage(Q, qd, U);
         motor_driver_set_voltage(U);
 
-        udp_interface_add_control_sample(q_global[0], q_global[1]);
+        udp_interface_add_control_sample(shaft_angles[0], shaft_angles[1], q_global[0], q_global[1], q_global[2], qd_global[0], qd_global[1], qd_global[2]);
         // LOGI nicht einschalten... sonst hackt der Motor
         //ESP_LOGI(TAG, "qd_soll = [%.3f, %.3f] m/s, m/s", q[0], q[1]);
         //ESP_LOGI(TAG, "qd_global = [%.3f, %.3f, %.3f] m/s, m/s, rad/s", qd_global[0], qd_global[1], qd_global[2]);
 
         // Wait for the next cycle
         xTaskDelayUntil(&last_wake, pdMS_TO_TICKS(cfg.task_period_ms));
-        */
+        
 
         /* Praktikum 5
         encoder_driver_get_angles(shaft_angles);
