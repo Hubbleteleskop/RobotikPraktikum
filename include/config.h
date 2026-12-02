@@ -75,16 +75,16 @@
 
 // Kinematics configuration constants
 #define KINEMATICS_DT ((float)CONTROL_SYSTEM_TASK_PERIOD_MS / 1000.0f) /**< Control system period [s] */
-#define KINEMATICS_WHEEL_DISTANCE 0.15f /**< Distance between the wheels [m] */
+#define KINEMATICS_WHEEL_DISTANCE 0.155f /**< Distance between the wheels [m] */
 
 // Position controller configuration constants
 #define POSITION_CONTROLLER_K1 0.6f /**< Position control parameter 1 [1/s] */
 #define POSITION_CONTROLLER_K2 2.0f /**< Position control parameter 2 [1/s] */
 #define POSITION_CONTROLLER_K3 0.8f /**< Position control parameter 3 [-] */
-#define POSITION_CONTROLLER_POSITION_TOLERANCE 0.01f /**< Position tolerance to consider target reached [m] */
-#define POSITION_CONTROLLER_ORIENTATION_TOLERANCE 0.01f /**< Orientation tolerance to consider target reached [rad] */
-#define POSITION_CONTROLLER_MAX_LINEAR_VELOCITY_X 0.1f /**< Maximum allowed linear robot velocity in x direction [m/s] */
-#define POSITION_CONTROLLER_MAX_ANGULAR_VELOCITY 0.3f /**< Maximum allowed angular robot velocity [rad/s] */
+#define POSITION_CONTROLLER_POSITION_TOLERANCE 0.005f /**< Position tolerance to consider target reached [m] */
+#define POSITION_CONTROLLER_ORIENTATION_TOLERANCE 0.005f /**< Orientation tolerance to consider target reached [rad] */
+#define POSITION_CONTROLLER_MAX_LINEAR_VELOCITY_X 0.2f /**< Maximum allowed linear robot velocity in x direction [m/s] */
+#define POSITION_CONTROLLER_MAX_ANGULAR_VELOCITY 1.0f /**< Maximum allowed angular robot velocity [rad/s] */
 
 // Control system configuration constants
 #define CONTROL_SYSTEM_TASK_PERIOD_MS 5                                               /**< Control system task period [ms] */

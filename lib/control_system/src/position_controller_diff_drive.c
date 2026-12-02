@@ -107,31 +107,15 @@ void position_controller_run(const float xi[3], float xid_d[3])
     {
         xid_d[0] = 0.0f;
         xid_d[1] = 0.0f;
-
         if (fabsf(angle_error) <= cfg.orientation_tolerance)
         {
-        xid_d[0] = 0.0f;
-        xid_d[1] = 0.0f;
-        xid_d[2] = 0.0f;
+            // Target reached
+            xid_d[2] = 0.0f;
+            xEventGroupSetBits(event_group, TARGET_REACHED_BIT);
         }
         else
         {
-            xid_d[0] = 0.0f;
-            xid_d[1] = 0.0f;
-
-            float gamma = atan2f(_xi_d[1] - xi[1], _xi_d[0] - xi[0]) - xi[2];
-            constrain_angle_to_pm_pi(&gamma); // Normalize gamma to the range [-pi, pi]
-
-            float delta = gamma + xi[2] - _xi_d[2];
-            constrain_angle_to_pm_pi(&delta); // Normalize delta to the range [-pi, pi]
-            if (fabsf(gamma) < 1e-3f)
-            {
-                xid_d[2] = cfg.k2 * gamma + cfg.k1 * cosf(gamma) * (gamma + cfg.k3 * delta);
-            }
-            else
-            {
-                xid_d[2] = cfg.k2 * gamma + cfg.k1 * sinf(gamma) * cosf(gamma) * (gamma + cfg.k3 * delta)/(gamma);
-            }
+            xid_d[2] = cfg.k2 * angle_error;
         }
             
     }
