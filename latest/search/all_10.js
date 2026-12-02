@@ -17,7 +17,7 @@ var searchData=
   ['pd_5fcontroller_5fkp_14',['PD_CONTROLLER_KP',['../config_8h.html#a3c8c4ce365d94b966e5b026aca2af1dc',1,'config.h']]],
   ['pd_5fcontroller_5fomega_5f0_15',['PD_CONTROLLER_OMEGA_0',['../config_8h.html#a091c4141e10bf1b6af1085912ccafb72',1,'config.h']]],
   ['periodic_20telemetry_20values_16',['A. Changing what&apos;s in a control sample (periodic telemetry values)',['../dir_7fb88deff7a1179c2129339c39b4c556.html#autotoc_md7',1,'']]],
-  ['phi_17',['phi',['../structsequencer__step__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'sequencer_step_t']]],
+  ['phi_17',['phi',['../classudp__core_1_1SequencerStep.html#ab30c622a174639ec92b375db9b2ee56d',1,'udp_core.SequencerStep.phi'],['../structsequencer__step__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'sequencer_step_t::phi'],['../structtelemetry__sequencer__sample__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'telemetry_sequencer_sample_t::phi'],['../structcmd__move__to__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'cmd_move_to_t::phi']]],
   ['pi_20velocity_20control_18',['PI-Velocity Control',['../dir_096b0de097b3e98f91191e9d894d4363.html#autotoc_md27',1,'']]],
   ['pi_5fcontroller_2ec_19',['pi_controller.c',['../lib_2control__system_2src_2pi__controller_8c.html',1,'(Global Namespace)'],['../templates_2pi__controller_8c.html',1,'(Global Namespace)']]],
   ['pi_5fcontroller_2eh_20',['pi_controller.h',['../lib_2control__system_2include_2pi__controller_8h.html',1,'(Global Namespace)'],['../templates_2pi__controller_8h.html',1,'(Global Namespace)']]],

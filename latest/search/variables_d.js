@@ -2,7 +2,7 @@ var searchData=
 [
   ['params_0',['params',['../structmotor__model__config__t.html#a8fe2874970fc1d9b05c7d54a40abeeaf',1,'motor_model_config_t']]],
   ['pd_5fcontroller_5fconfig_1',['pd_controller_config',['../structcontrol__system__config__t.html#a4278fb13ee380764e690bf2a9ea90621',1,'control_system_config_t']]],
-  ['phi_2',['phi',['../structsequencer__step__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'sequencer_step_t']]],
+  ['phi_2',['phi',['../classudp__core_1_1SequencerStep.html#ab30c622a174639ec92b375db9b2ee56d',1,'udp_core.SequencerStep.phi'],['../structsequencer__step__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'sequencer_step_t::phi'],['../structtelemetry__sequencer__sample__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'telemetry_sequencer_sample_t::phi'],['../structcmd__move__to__t.html#ab30c622a174639ec92b375db9b2ee56d',1,'cmd_move_to_t::phi']]],
   ['pi_5fcontroller_5fconfig_3',['pi_controller_config',['../structcontrol__system__config__t.html#a6ae958f00676b21b8a984f3ba02c31c0',1,'control_system_config_t']]],
   ['port_4',['port',['../classudp__core_1_1UdpClient.html#af8fb0f45ee0195c7422a49e6a8d72369',1,'udp_core::UdpClient']]],
   ['pose_5fphi_5',['pose_phi',['../structtelemetry__control__sample__t.html#a9e5b5d5154653c2cdec38c6ec135183d',1,'telemetry_control_sample_t']]],

@@ -30,10 +30,11 @@ var searchData=
   ['motor_5fr_5fmotor_5fconstant_27',['MOTOR_R_MOTOR_CONSTANT',['../config_8h.html#a09278a225920e2f9f16d17600b07c1e7',1,'config.h']]],
   ['motor_5fr_5ftransmission_5fratio_28',['MOTOR_R_TRANSMISSION_RATIO',['../config_8h.html#a9ae30fa8534950fa394ec3e9128cc089',1,'config.h']]],
   ['motor_5fr_5fwheel_5fradius_29',['MOTOR_R_WHEEL_RADIUS',['../config_8h.html#a87139ffda060be638af8b13f5bcd5895',1,'config.h']]],
-  ['msg_5ftype_5fcmd_5fremove_5fstep_30',['MSG_TYPE_CMD_REMOVE_STEP',['../udp__interface_8c.html#a6dd80d86977bd9aa3d2abbd352e7090d',1,'udp_interface.c']]],
-  ['msg_5ftype_5fcmd_5fsafety_31',['MSG_TYPE_CMD_SAFETY',['../udp__interface_8c.html#ad38df96a9e3721133adfc43d60abf043',1,'udp_interface.c']]],
-  ['msg_5ftype_5fcmd_5fwait_32',['MSG_TYPE_CMD_WAIT',['../udp__interface_8c.html#ad776ec0871712a4bee32c53cb4544d4b',1,'udp_interface.c']]],
-  ['msg_5ftype_5fgoodbye_33',['MSG_TYPE_GOODBYE',['../udp__interface_8c.html#ac127c599c533ae995788c86513dc5ef5',1,'udp_interface.c']]],
-  ['msg_5ftype_5fhello_34',['MSG_TYPE_HELLO',['../udp__interface_8c.html#afdef16404a087bcc073000bdde23b168',1,'udp_interface.c']]],
-  ['msg_5ftype_5ftelemetry_35',['MSG_TYPE_TELEMETRY',['../udp__interface_8c.html#a1f55b394c8e45d53381f2aa96cd89030',1,'udp_interface.c']]]
+  ['msg_5ftype_5fcmd_5fmove_5fto_30',['MSG_TYPE_CMD_MOVE_TO',['../udp__interface_8c.html#a6ee30cdf84a3ed79d1a6ee82bbb2faaf',1,'udp_interface.c']]],
+  ['msg_5ftype_5fcmd_5fremove_5fstep_31',['MSG_TYPE_CMD_REMOVE_STEP',['../udp__interface_8c.html#a6dd80d86977bd9aa3d2abbd352e7090d',1,'udp_interface.c']]],
+  ['msg_5ftype_5fcmd_5fsafety_32',['MSG_TYPE_CMD_SAFETY',['../udp__interface_8c.html#ad38df96a9e3721133adfc43d60abf043',1,'udp_interface.c']]],
+  ['msg_5ftype_5fcmd_5fwait_33',['MSG_TYPE_CMD_WAIT',['../udp__interface_8c.html#ad776ec0871712a4bee32c53cb4544d4b',1,'udp_interface.c']]],
+  ['msg_5ftype_5fgoodbye_34',['MSG_TYPE_GOODBYE',['../udp__interface_8c.html#ac127c599c533ae995788c86513dc5ef5',1,'udp_interface.c']]],
+  ['msg_5ftype_5fhello_35',['MSG_TYPE_HELLO',['../udp__interface_8c.html#afdef16404a087bcc073000bdde23b168',1,'udp_interface.c']]],
+  ['msg_5ftype_5ftelemetry_36',['MSG_TYPE_TELEMETRY',['../udp__interface_8c.html#a1f55b394c8e45d53381f2aa96cd89030',1,'udp_interface.c']]]
 ];

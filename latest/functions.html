@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 
 
 <h3 class="doxsection"><a id="index_h" name="index_h"></a>- h -</h3><ul>
-<li>header&#160;:&#160;<a class="el" href="structcmd__remove__sequencer__step__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_remove_sequencer_step_t</a>, <a class="el" href="structcmd__safety__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_safety_t</a>, <a class="el" href="structcmd__wait__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_wait_t</a></li>
+<li>header&#160;:&#160;<a class="el" href="structcmd__move__to__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_move_to_t</a>, <a class="el" href="structcmd__remove__sequencer__step__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_remove_sequencer_step_t</a>, <a class="el" href="structcmd__safety__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_safety_t</a>, <a class="el" href="structcmd__wait__t.html#a1983377d7bf8d5236d470af1e9811e5f">cmd_wait_t</a></li>
 <li>hostname&#160;:&#160;<a class="el" href="structudp__interface__config__t.html#af203df082d5c6dcaa0c88b07cf86466d">udp_interface_config_t</a></li>
 </ul>
 
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 <li>motor_constant&#160;:&#160;<a class="el" href="structmotor__model__params__t.html#a6c16db8466708170bff599a4921818ff">motor_model_params_t</a></li>
 <li>motor_driver_config&#160;:&#160;<a class="el" href="structcontrol__system__config__t.html#a102938c664ed89d2fa59bc6bc34f6d7a">control_system_config_t</a></li>
 <li>motor_model_config&#160;:&#160;<a class="el" href="structcontrol__system__config__t.html#a96352ad150f1e3de7b1abbed36369522">control_system_config_t</a></li>
-<li>move_to_position&#160;:&#160;<a class="el" href="structsequencer__step__t.html#a213b79c849c9f8afd45016fc10bd2555">sequencer_step_t</a></li>
+<li>move_to&#160;:&#160;<a class="el" href="structsequencer__step__t.html#aa7107c502fd27a0dbf893c133d81e9e7">sequencer_step_t</a></li>
 <li>msg_type&#160;:&#160;<a class="el" href="structcmd__header__t.html#af95f620c0e85b634c0caee87127b12a8">cmd_header_t</a>, <a class="el" href="structtelemetry__packet__t.html#af95f620c0e85b634c0caee87127b12a8">telemetry_packet_t</a></li>
 </ul>
 
@@ -250,7 +250,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 <h3 class="doxsection"><a id="index_p" name="index_p"></a>- p -</h3><ul>
 <li>params&#160;:&#160;<a class="el" href="structmotor__model__config__t.html#a8fe2874970fc1d9b05c7d54a40abeeaf">motor_model_config_t</a></li>
 <li>pd_controller_config&#160;:&#160;<a class="el" href="structcontrol__system__config__t.html#a4278fb13ee380764e690bf2a9ea90621">control_system_config_t</a></li>
-<li>phi&#160;:&#160;<a class="el" href="structsequencer__step__t.html#ab30c622a174639ec92b375db9b2ee56d">sequencer_step_t</a></li>
+<li>phi&#160;:&#160;<a class="el" href="structcmd__move__to__t.html#ab30c622a174639ec92b375db9b2ee56d">cmd_move_to_t</a>, <a class="el" href="structsequencer__step__t.html#ab30c622a174639ec92b375db9b2ee56d">sequencer_step_t</a>, <a class="el" href="structtelemetry__sequencer__sample__t.html#ab30c622a174639ec92b375db9b2ee56d">telemetry_sequencer_sample_t</a>, <a class="el" href="classudp__core_1_1SequencerStep.html#ab30c622a174639ec92b375db9b2ee56d">SequencerStep</a></li>
 <li>pi_controller_config&#160;:&#160;<a class="el" href="structcontrol__system__config__t.html#a6ae958f00676b21b8a984f3ba02c31c0">control_system_config_t</a></li>
 <li>port&#160;:&#160;<a class="el" href="classudp__core_1_1UdpClient.html#af8fb0f45ee0195c7422a49e6a8d72369">UdpClient</a></li>
 <li>pose_phi&#160;:&#160;<a class="el" href="structtelemetry__control__sample__t.html#a9e5b5d5154653c2cdec38c6ec135183d">telemetry_control_sample_t</a></li>
@@ -272,6 +272,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 <li>safety_level&#160;:&#160;<a class="el" href="structtelemetry__safety__sample__t.html#a3fdbfffd28afe13de3747119b5a8cc2f">telemetry_safety_sample_t</a></li>
 <li>safety_sample_count&#160;:&#160;<a class="el" href="structtelemetry__packet__t.html#ae7d34577dbf7d03aa311d7c6b6001d56">telemetry_packet_t</a></li>
 <li>safety_samples&#160;:&#160;<a class="el" href="structtelemetry__packet__t.html#a7f1954c08e8658b9157b7676ade29e26">telemetry_packet_t</a>, <a class="el" href="classudp__core_1_1TelemetryBatch.html#a9baebbada21958bbda6350051db1f0f9">TelemetryBatch</a></li>
+<li>send_move_to()&#160;:&#160;<a class="el" href="classudp__core_1_1UdpClient.html#a5849f6e92ff2f77035fd2cf06689ebe2">UdpClient</a></li>
 <li>send_remove_step()&#160;:&#160;<a class="el" href="classudp__core_1_1UdpClient.html#a357ba1f65c51bd636ea722a1ac79d2c2">UdpClient</a></li>
 <li>send_safety()&#160;:&#160;<a class="el" href="classudp__core_1_1UdpClient.html#a282c55b379b18aa591f77a9e94f14786">UdpClient</a></li>
 <li>send_wait()&#160;:&#160;<a class="el" href="classudp__core_1_1UdpClient.html#a668ea7dab8f2d023ddca50f7086b9cb7">UdpClient</a></li>
@@ -319,12 +320,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 
 
 <h3 class="doxsection"><a id="index_x" name="index_x"></a>- x -</h3><ul>
-<li>x&#160;:&#160;<a class="el" href="structsequencer__step__t.html#ad0da36b2558901e21e7a30f6c227a45e">sequencer_step_t</a></li>
+<li>x&#160;:&#160;<a class="el" href="structcmd__move__to__t.html#ad0da36b2558901e21e7a30f6c227a45e">cmd_move_to_t</a>, <a class="el" href="structsequencer__step__t.html#ad0da36b2558901e21e7a30f6c227a45e">sequencer_step_t</a>, <a class="el" href="structtelemetry__sequencer__sample__t.html#ad0da36b2558901e21e7a30f6c227a45e">telemetry_sequencer_sample_t</a>, <a class="el" href="classudp__core_1_1SequencerStep.html#ad0da36b2558901e21e7a30f6c227a45e">SequencerStep</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_y" name="index_y"></a>- y -</h3><ul>
-<li>y&#160;:&#160;<a class="el" href="structsequencer__step__t.html#aa4f0d3eebc3c443f9be81bf48561a217">sequencer_step_t</a></li>
+<li>y&#160;:&#160;<a class="el" href="structcmd__move__to__t.html#aa4f0d3eebc3c443f9be81bf48561a217">cmd_move_to_t</a>, <a class="el" href="structsequencer__step__t.html#aa4f0d3eebc3c443f9be81bf48561a217">sequencer_step_t</a>, <a class="el" href="structtelemetry__sequencer__sample__t.html#aa4f0d3eebc3c443f9be81bf48561a217">telemetry_sequencer_sample_t</a>, <a class="el" href="classudp__core_1_1SequencerStep.html#aa4f0d3eebc3c443f9be81bf48561a217">SequencerStep</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
